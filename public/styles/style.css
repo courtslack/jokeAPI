@@ -1,0 +1,19 @@
+body{
+    background-color: 	#f13333;
+    color: #7332ff;
+    text-align: center;
+    margin-top: 200px;
+}
+
+button {
+    background-color: #a9339a;
+    color: #f13333;
+    font-size: 20px;
+    padding: 5px;
+    margin-top: 50px;
+}
+
+h2, h3{
+    font-size: 30px;
+    color: #9335C6;
+}
